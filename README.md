@@ -14,6 +14,8 @@ _Detailed confidence scores and character distribution analysis._
 
 ## 🚀 Overview
 
+**Live Demo:** [language-fingerprinter.streamlit.app](https://language-fingerprinter.streamlit.app/)
+
 Traditional language detection often relies on word dictionaries, which can fail with short texts, misspellings, or slang. The **Language Fingerprinter** takes a different approach by analyzing the "morphological fingerprint" of a language—the unique sequences of characters that appear most frequently.
 
 By counting character bigrams and trigrams (sequences of 2 and 3 letters), the model can accurately distinguish between languages even when they share similar alphabets or roots.
