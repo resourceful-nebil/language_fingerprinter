@@ -2,6 +2,14 @@
 
 A machine learning application that identifies the language of a text input using **Character N-grams** and **Linguistic Fingerprinting**. This project demonstrates how character-level statistical patterns can be used for robust language identification.
 
+## 🖼️ Preview
+
+![Language Fingerprinter Detection](screenshot1.png)
+_Detecting Arabic text and identifying linguistic patterns._
+
+![Language Fingerprinter Analytics](screenshot2.png)
+_Detailed confidence scores and character distribution analysis._
+
 ## 🚀 Overview
 
 Traditional language detection often relies on word dictionaries, which can fail with short texts, misspellings, or slang. The **Language Fingerprinter** takes a different approach by analyzing the "morphological fingerprint" of a language—the unique sequences of characters that appear most frequently.
