@@ -1,0 +1,6 @@
+streamlit
+datasets
+scikit-learn
+nltk
+joblib
+requests
