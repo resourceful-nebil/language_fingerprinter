@@ -1,5 +1,7 @@
 # 🌍 Language Fingerprinter
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://language-fingerprinter.streamlit.app/)
+
 A machine learning application that identifies the language of a text input using **Character N-grams** and **Linguistic Fingerprinting**. This project demonstrates how character-level statistical patterns can be used for robust language identification.
 
 ## 🖼️ Preview
